@@ -1,0 +1,99 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: Baloo2;
+    src: url(../Resources/Fonts/Baloo2-VariableFont_wght.ttf);
+}
+
+h1,
+header h3 {
+    text-transform: lowercase;
+}
+
+body {
+    background-image: linear-gradient(#caa6c3, #f2c2b3, #5f6fb5);
+    min-height: 100vh;
+    font-family: Baloo2, monospace;
+    color: #2e2a4a;
+}
+
+header {
+    position: sticky;
+    top: 2%;
+    margin: 2% 5%;
+    padding: 0.75rem 2rem;
+    border-radius: 2rem;
+    background-color: #ffffffcc;
+    backdrop-filter: blur(0.5rem);
+
+    display: flex;
+    align-items: center;
+}
+
+header section {
+    flex: 1;
+    text-align: center;
+}
+
+header section:first-child {
+    text-align: start;
+}
+
+header section:last-child {
+    text-align: end;
+}
+
+.pages {
+    display: flex;
+    justify-content: center;
+    flex: 0;
+    width: fit-content;
+    text-align: center;
+    background-color: #5f6fb528;
+    padding: 0.3rem;
+    border-radius: 10rem;
+}
+
+.pages a {
+    width: 6.5rem;
+    padding: 0.5rem;
+    text-decoration: none;
+    color: #2e2a4a;
+    border-radius: 5rem;
+}
+
+a.selected {
+    background-color: #5f6fb5;
+    color: white;
+}
+
+.button {
+    background-color: #f2c2b3;
+    padding: 0.75rem 1rem;
+    border: none;
+    border-radius: 10rem;
+    color: #2e2a4a;
+    text-decoration: none;
+}
+
+.secondary {
+    background-color: transparent;
+    padding: 0.75rem 1rem;
+    border: none;
+    border-radius: 10rem;
+    color: white;
+    border: 2px solid #f2c2b3;
+    text-decoration: none;
+}
+
+.button:hover {
+    transform: scale(1.1);
+}
+
+main {
+    padding: 5%;
+}
