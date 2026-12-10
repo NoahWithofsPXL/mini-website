@@ -1,0 +1,126 @@
+#hero {
+    background-color: transparent;
+    box-shadow: none;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+}
+
+#hero .button {
+    width: 25%;
+    font-weight: bold;
+    font-size: 1.5rem;
+    text-align: center;
+    background-color: #5f6fb5;
+    color: white;
+}
+
+#hero h1 {
+    font-size: 7rem;
+    text-align: center;
+    color: white;
+}
+
+#hero h3 {
+    font-size: 2.5rem;
+    color: #ffffff86;
+    text-align: center;
+    padding: 0 10%;
+}
+
+#intro,
+#people,
+#learned {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+
+#intro div,
+#learned div,
+#people section {
+    flex: 1;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+main>section,
+main>div>section {
+    background-color: #7582bea4;
+    box-shadow: 0 0 1rem #2e2a4a31;
+    padding: 2rem;
+    border-radius: 2rem;
+}
+
+main>div {
+    display: flex;
+    gap: 2rem;
+}
+
+main>div section {
+    flex: 1;
+}
+
+p {
+    color: white;
+}
+
+section>p,
+section>div>p {
+    text-align: justify;
+}
+
+h2 {
+    font-size: 3rem;
+    line-height: 3rem;
+    margin-bottom: 1rem;
+}
+
+.quote {
+    margin-left: 2rem;
+    margin-top: 2rem;
+    padding-left: 1rem;
+    border-left: 0.5rem solid #f2c2b3;
+    color: #f2c2b3;
+}
+
+.profiles {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.profiles article,
+#day article {
+    background-color: #f2c2b3;
+    padding: 1rem;
+    border-radius: 1rem;
+}
+
+.profiles p,
+#day p {
+    color: #2e2a4a;
+}
+
+#day section {
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+#day article {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+}

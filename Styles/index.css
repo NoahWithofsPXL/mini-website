@@ -1,14 +1,10 @@
-.main-info {
-    display: flex;
-    gap: 2rem;
-}
-
 a {
-    color: white;
+    user-select: none;
 }
 
-.main-info article {
-    flex: 1;
+.hero>article {
+    box-shadow: 0 0 10px #2e2a4a1f;
+    height: fit-content;
 }
 
 .name {
@@ -16,40 +12,27 @@ a {
     text-align: center;
     padding: 0 25%;
     line-height: 5.5rem;
-    margin-bottom: 5rem;
-}
-
-.description {
-    background-color: white;
-    padding: 4%;
-    border-radius: 2rem;
-}
-
-.key-values {
-    display: flex;
-    justify-content: space-between;
-    gap: 0.5rem;
-}
-
-.key-values article {
-    padding: 1rem 1.5rem;
-    flex: 1;
-    background-color: #5f6fb528;
-    border-radius: 1.5rem;
+    margin-bottom: 3rem;
 }
 
 .quick-info {
-    background-color: #2e2a4a;
-    color: white;
-    padding: 4%;
+    background-color: white;
+    color: #2e2a4a;
+    padding: 2rem 4rem;
     border-radius: 2rem;
+    display: flex;
+    align-items: center;
+}
+
+.quick-info>section {
+    width: 75%;
 }
 
 li {
     list-style-type: none;
 }
 
-.contact nav {
+.contact {
     display: flex;
     flex-direction: column;
     gap: 1rem;
@@ -61,10 +44,118 @@ li {
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
+    margin: 1rem 0;
 }
 
 .skills li {
-    border: 1px solid #f2c2b3;
+    border: 1px solid #5f6fb5;
     border-radius: 10rem;
     padding: 0.5rem 1rem;
+    user-select: none;
+}
+
+.timeline {
+    list-style: none;
+    margin: 1rem 0;
+    border-left: 2px solid #2e2a4a;
+    padding-left: 1rem;
+}
+
+.timeline li {
+    margin-bottom: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    align-items: left;
+}
+
+.timeline .date {
+    background-color: #5f6fb5;
+    color: white;
+    padding: 0.25rem 0.6rem;
+    border-radius: 0.5rem;
+    width: fit-content;
+    user-select: none;
+}
+
+.timeline .degree {
+    font-size: 1.05rem;
+    font-weight: 600;
+}
+
+.nav-action {
+    border: none;
+    background-color: #5f6fb5;
+    color: white;
+    margin: 2rem 25%;
+    margin-bottom: 2rem;
+    width: 50%;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.25rem;
+}
+
+.nav-action img {
+    width: 1.5rem;
+}
+
+.tabs {
+    background-color: #cbcfe3b9;
+    display: flex;
+    width: 15rem;
+    padding: 0.25rem;
+    border-radius: 10rem;
+}
+
+.tabs button {
+    background-color: transparent;
+    border: none;
+    text-transform: lowercase;
+    flex: 1;
+    padding: 0.75rem 0.25rem;
+    border-radius: 10rem;
+}
+
+.tabs button.selected {
+    background-color: #5f6fb5;
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-items: center;
+    color: white;
+}
+
+.projects h1 {
+    color: white;
+    font-size: 4rem;
+}
+
+#projects-game {
+    margin: 2rem 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+#projects-game>article {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.image-container {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+}
+
+.image-container>img {
+    width: 100%;
+    border-radius: 2rem;
 }

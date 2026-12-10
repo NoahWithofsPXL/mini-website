@@ -4,6 +4,11 @@
     box-sizing: border-box;
 }
 
+::selection {
+    color: #2e2a4a;
+    background: #f2c2b3;
+}
+
 @font-face {
     font-family: Baloo2;
     src: url(../Resources/Fonts/Baloo2-VariableFont_wght.ttf);
@@ -19,6 +24,12 @@ body {
     min-height: 100vh;
     font-family: Baloo2, monospace;
     color: #2e2a4a;
+}
+
+body,
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 8rem;
 }
 
 header {
@@ -66,7 +77,8 @@ header section:last-child {
     border-radius: 5rem;
 }
 
-a.selected {
+a.selected,
+button.selected {
     background-color: #5f6fb5;
     color: white;
 }
@@ -85,7 +97,7 @@ a.selected {
     padding: 0.75rem 1rem;
     border: none;
     border-radius: 10rem;
-    color: white;
+    color: #2e2a4a;
     border: 2px solid #f2c2b3;
     text-decoration: none;
 }
