@@ -105,6 +105,14 @@ h2 {
     border-radius: 1rem;
 }
 
+.profiles p::selection,
+.profiles h3::selection,
+#day p::selection,
+#day h3::selection {
+    color: white;
+    background: #5f6fb5;
+}
+
 .profiles p,
 #day p {
     color: #2e2a4a;
